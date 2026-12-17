@@ -1,0 +1,6 @@
+{
+  "name": "Pic BD",
+  "description": "Pinterest-style photo discovery and wallpaper downloader app",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

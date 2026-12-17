@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">Pic BD</string>
+    <string name="brand_pic">Pic</string>
+    <string name="brand_bd">BD</string>
+    <string name="search_hint">Search nature, anime, cars, wallpapers…</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="cat_all">All</string>
+    <string name="cat_nature">Nature</string>
+    <string name="cat_bike">Bike</string>
+    <string name="cat_car">Car</string>
+    <string name="cat_islamic">Islamic</string>
+    <string name="cat_anime">Anime</string>
+    <string name="cat_love">Love</string>
+    <string name="cat_dp">DP</string>
+    <string name="cat_wallpaper">Wallpaper</string>
+
+    <string name="action_download">Download</string>
+    <string name="action_downloading">Saving…</string>
+    <string name="action_set_wallpaper">Set Wallpaper</string>
+    <string name="action_setting_wallpaper">Applying…</string>
+    <string name="action_share">Share</string>
+    <string name="action_favorite">Favorite</string>
+    <string name="action_unfavorite">Remove favorite</string>
+    <string name="action_back">Back</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Retry</string>
+
+    <string name="detail_wallpaper_title">Set as Wallpaper</string>
+    <string name="detail_wallpaper_home">Home screen</string>
+    <string name="detail_wallpaper_lock">Lock screen</string>
+    <string name="detail_wallpaper_both">Both screens</string>
+    <string name="detail_more_like_this">More in %1$s</string>
+
+    <string name="msg_saved_gallery">Saved to Gallery (Pictures/Pic BD)</string>
+    <string name="msg_download_failed">Could not download image. Check your connection.</string>
+    <string name="msg_wallpaper_set">Wallpaper updated successfully</string>
+    <string name="msg_wallpaper_failed">Failed to set wallpaper. Please try again.</string>
+    <string name="msg_share_failed">Could not prepare image for sharing.</string>
+    <string name="msg_added_favorite">Saved to Favorites</string>
+    <string name="msg_removed_favorite">Removed from Favorites</string>
+    <string name="msg_storage_permission_needed">Storage permission is needed to save photos on this Android version.</string>
+
+    <string name="favorites_title">Your Favorites</string>
+    <string name="favorites_subtitle">%1$d saved photos on this device</string>
+    <string name="favorites_empty_title">No favorites yet</string>
+    <string name="favorites_empty_body">Tap the heart on any photo to save it locally for quick access anytime.</string>
+    <string name="favorites_explore_cta">Explore Photos</string>
+
+    <string name="search_title">Discover</string>
+    <string name="search_recent_title">Recent searches</string>
+    <string name="search_trending_title">Popular categories</string>
+    <string name="search_results_count">%1$d photos found</string>
+    <string name="search_empty_title">No matching photos</string>
+    <string name="search_empty_body">Try searching for Nature, Bike, Car, Islamic, Anime, Love, DP, or Wallpaper.</string>
+
+    <string name="profile_title">Profile</string>
+    <string name="profile_guest_badge">Local Collection · No Login Needed</string>
+    <string name="profile_stat_favorites">Favorites</string>
+    <string name="profile_stat_downloads">Downloads</string>
+    <string name="profile_stat_categories">Categories</string>
+    <string name="profile_edit_name">Edit display name</string>
+    <string name="profile_hd_toggle_title">HD Download Quality</string>
+    <string name="profile_hd_toggle_sub">Save full 1080px+ resolution to gallery</string>
+    <string name="profile_recent_downloads">Recent Downloads</string>
+    <string name="profile_no_downloads">Photos you download to your gallery will appear here.</string>
+    <string name="profile_clear_favorites">Clear all favorites</string>
+    <string name="profile_clear_downloads">Clear download history</string>
+    <string name="profile_about_title">Pic BD v1.0</string>
+    <string name="profile_about_sub">Fast Pinterest-style photo &amp; wallpaper saver</string>
+
+    <string name="admin_login_title">Admin Login</string>
+    <string name="admin_login_subtitle">Enter admin password to manage uploaded photos</string>
+    <string name="admin_password_label">Admin password</string>
+    <string name="admin_password_error">Incorrect password. Try again.</string>
+    <string name="admin_login_cta">Login</string>
+    <string name="admin_panel_title">Admin Panel</string>
+    <string name="admin_upload_photo">Upload Photo</string>
+    <string name="admin_change_photo">Change Photo</string>
+    <string name="admin_photo_title_label">Photo title</string>
+    <string name="admin_photo_title_hint">Enter a title for this photo</string>
+    <string name="admin_category_label">Category</string>
+    <string name="admin_publish">Publish</string>
+    <string name="admin_publishing">Publishing…</string>
+    <string name="admin_uploaded_list_title">Uploaded Photos</string>
+    <string name="admin_uploaded_empty">No uploaded photos yet. Pick a photo above and tap Publish.</string>
+    <string name="admin_delete_photo">Delete photo</string>
+    <string name="admin_published_msg">Photo published to %1$s</string>
+    <string name="admin_deleted_msg">Uploaded photo deleted</string>
+    <string name="admin_upload_error">Could not save selected image. Please try another.</string>
+    <string name="admin_validation_missing">Please choose a photo and enter a title.</string>
+</resources>
